@@ -15,5 +15,7 @@ Accepted Keys
 ***
 ## Example Code
 (Copy) CONTROL,VK_C
+
 (Paste) CONTROL, VK_V
+
 (ALT + F4) MENU,F4
